@@ -1,3 +1,6 @@
+# Demo
+https://github.com/user-attachments/assets/5ba60de7-401d-47fa-a0e2-2c251ae370d1
+
 # 🧩 Excel Automation Engine
 
 #### The Excel Automation Engine is a portfolio-ready Python tool for automating Excel data cleaning, validation, and reporting. It is config-driven, meaning no code changes are needed to adapt to different client datasets.
