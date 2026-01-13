@@ -1,0 +1,35 @@
+columns:
+  required:
+    - order_id
+    - date
+    - amount
+    - status
+
+  drop:
+    - temp_notes
+
+fill_missing:
+  amount: 0
+
+mappings:
+  status:
+    "YES": "Yes"
+    "yes": "Yes"
+    "NO": "No"
+    "no ": "No"
+
+types:
+  order_id: int
+  amount: float
+  date:
+    date:
+      format: "%Y-%m-%d"
+
+row_validations:
+  amount:
+    required: true
+    min: 0
+
+  status:
+    required: true
+    allowed: ["Yes", "No"]
